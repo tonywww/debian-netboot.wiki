@@ -3,9 +3,9 @@
 timeout 10;
 ````
 
-2. 运行以上命令查看interface名称.
+2. 运行以下命令查看interface名称.
 
-   如果interface名称不是`eth0`，请将以下步骤3、4里的`eth0`替换为实际的interface名.
+   如果interface名称不是`eth0`，请将步骤3、4里的`eth0`替换为实际的interface名.
 ````
 ip link
 ````
