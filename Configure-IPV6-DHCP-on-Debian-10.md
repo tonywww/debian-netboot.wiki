@@ -1,4 +1,4 @@
-1. Edit the /etc/dhcp/dhclient6.conf file, and add the following line:
+1. Edit the `/etc/dhcp/dhclient6.conf` file, and add the following line:
 ````
 timeout 10;
 ````
@@ -10,7 +10,7 @@ timeout 10;
 ip link
 ````
 
-3. Edit the /etc/network/interfaces file, and add the following line:
+3. Edit the `/etc/network/interfaces` file, and add the following line:
 ````
 iface eth0 inet6 auto
     up sleep 5
