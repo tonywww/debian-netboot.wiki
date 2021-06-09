@@ -3,7 +3,7 @@
 timeout 10;
 ````
 
-2. 运行以下命令查看interface名称.
+2. 运行以下命令查看interface名称. (一般为`eth0`或`ens3`等)
 
    如果interface名称不是`eth0`，请将步骤3、4里的`eth0`替换为实际的interface名.
 ````
